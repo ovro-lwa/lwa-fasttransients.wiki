@@ -107,14 +107,12 @@ The `config.ini` file contains paths and settings necessary for running the pipe
 ```ini
 [Paths]
 ChannelizeScriptPath = /path/to/channelize_script.py
-HDF5ConversionScriptPath = /path/to/hdf5_conversion_script.py
 PyTorchDedispersionPath = /path/to/PyTorchDedispersion
 ```
 
 **Settings:**
 
 - `ChannelizeScriptPath`: Path to the [script](https://github.com/lwa-project/pulsar/blob/main/writePsrfits2.py) used for channelizing the voltage beam files.
-- `HDF5ConversionScriptPath`: Path to the [script](https://github.com/lwa-project/pulsar/blob/main/writeHDF5FromPsrfits.py) used for converting FITS files to HDF5 format.
 - `PyTorchDedispersionPath`: Path to the [PyTorchDedispersion](https://github.com/nkosogor/PyTorchDedispersion) repository.
 
 ### Examples of different configuration setups
@@ -126,7 +124,6 @@ Depending on your environment and file locations, you may need to adjust these p
 ```ini
 [Paths]
 ChannelizeScriptPath = /home/user/pulsar/writePsrfits2.py
-HDF5ConversionScriptPath = /home/user/pulsar/writeHDF5FromPsrfits.py
 PyTorchDedispersionPath = /home/user/PyTorchDedispersion
 ```
 
