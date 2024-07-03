@@ -1,10 +1,10 @@
 # Usage
 
-## Preparing Your Data
+## Preparing Your Metadata to run the Pipeline
 
 ### Detailed instructions on using `prepare_metadata.py`
 
-The first step in using the OVRO-LWA Fast Transients pipeline is to prepare your source data in JSON format. This is done using the `prepare_metadata.py` script. This script collects metadata about your source and saves it to a specified JSON file.
+The first step in using the OVRO-LWA Fast Transients pipeline is to prepare your source data in JSON format. This is done using the `prepare_metadata.py` script. This script collects metadata about your source (such as the voltage beam file name) and saves it to a specified JSON file.
 
 **Usage:**
 
